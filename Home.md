@@ -5,4 +5,4 @@ The project should emulate a real situation in a company. The company employees 
 ## Use Case Diagram
 ![car park](https://cloud.githubusercontent.com/assets/22473780/19518904/cbce3472-9609-11e6-94cd-d031705cb596.jpg)
 ## Class Diagram
-![car park class diagram](https://cloud.githubusercontent.com/assets/22473780/19518949/feaa1898-9609-11e6-90b9-9aaabd40d12e.jpg)
+![car park class diagram 1](https://cloud.githubusercontent.com/assets/22473780/19519023/46ab4a40-960a-11e6-8fac-00a3ae5e02bc.jpg)
