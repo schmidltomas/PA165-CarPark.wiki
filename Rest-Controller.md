@@ -1,4 +1,4 @@
-### Admin/Employee collection 
+### Admin/Employee resources collection 
 
 "admin" can be exchanged for "employee"
 
@@ -22,8 +22,9 @@ Http Code: 200 OK
 
 Update admin resource <br />
 Request: `PUT /pa165/rest/admin/update/` <br />
+Http Code: 200 OK
 
-### Car collection 
+### Car resources collection 
 
 Return cars collection <br />
 Request: `GET /pa165/rest/car/getAll` <br />
@@ -43,3 +44,20 @@ Request: `DELETE /pa165/rest/car/remove/{id}` <br />
 
 Uprate car resource <br />
 Request: `PUT /pa165/rest/car/update/` <br />
+
+### Reservation resources collection
+
+Return reservations collection <br />
+Request: `GET /pa165/rest/reservation/getAll` <br />
+
+Return reservation resource <br />
+Request: `GET /pa165/rest/reservation/getById?id={id}` <br />
+
+Create new reservation resource <br />
+Request: `POST /pa165/rest/reservation/create/` <br />
+
+Remove reservation resource <br />
+Request: `DELETE /pa165/rest/reservation/remove/{id}` <br />
+
+Uprate reservation resource <br />
+Request: `PUT /pa165/rest/reservation/update/` <br />
