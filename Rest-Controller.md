@@ -16,3 +16,8 @@ Http Code: 200 OK
 
 Delete admin resource <br />
 Request: `/pa165/rest/admin/remove/{id}` <br />
+Http Code: 200 OK
+
+Return admin resource <br />
+Request: `GET /pa165/rest/admin/getByName?firstName={firstName}&lastName={lastName}` <br />
+Http Code: 200 OK
