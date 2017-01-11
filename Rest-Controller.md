@@ -5,5 +5,5 @@
 Request: `GET /pa165/rest/admin/getAll` 
 Http Code: 200 OK
 
-Request: `GET /pa165/rest/employee/getById?id=1`
+Request: `GET /pa165/rest/employee/getById?id={id}`
 Http Code: 200 OK
