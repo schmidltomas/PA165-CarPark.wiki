@@ -2,8 +2,17 @@
 
 "admin" can be exchanged for "employee"
 
+Return admins collection <br />
 Request: `GET /pa165/rest/admin/getAll` <br />
 Http Code: 200 OK
 
-Request: `GET /pa165/rest/employee/getById?id={id}` <br />
+Return admin resource <br />
+Request: `GET /pa165/rest/admin/getById?id={id}` <br />
 Http Code: 200 OK
+
+Create new admin resource <br />
+Request: `/pa165/rest/admin/create/` <br />
+Http Code: 200 OK
+
+Delete admin resource <br />
+Request: `/pa165/rest/admin/remove/{id}` <br />
