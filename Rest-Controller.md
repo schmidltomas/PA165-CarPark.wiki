@@ -9,6 +9,8 @@ Http Code: 200 OK
 Return admin resource <br />
 Request: `GET /pa165/rest/admin/getById?id={id}` <br />
 Http Code: 200 OK
+Request: `GET /pa165/rest/admin/getByName?firstName={firstName}&lastName={lastName}` <br />
+Http Code: 200 OK
 
 Create new admin resource <br />
 Request: `/pa165/rest/admin/create/` <br />
@@ -18,6 +20,10 @@ Delete admin resource <br />
 Request: `/pa165/rest/admin/remove/{id}` <br />
 Http Code: 200 OK
 
-Return admin resource <br />
-Request: `GET /pa165/rest/admin/getByName?firstName={firstName}&lastName={lastName}` <br />
+### Car collection 
+
+Return cars collection <br />
+Request: `GET /pa165/rest/car/getAll` <br />
 Http Code: 200 OK
+
+
