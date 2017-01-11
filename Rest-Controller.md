@@ -1,4 +1,6 @@
-### Admin/Employee collection - "admin" can be exchanged for "employee"
+### Admin/Employee collection 
+
+"admin" can be exchanged for "employee"
 
 Request: `GET /pa165/rest/admin/getAll`
 Http Code: 200 OK
