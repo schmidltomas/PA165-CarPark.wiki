@@ -8,7 +8,7 @@ Http Code: 200 OK
 
 Return admin resource <br />
 Request: `GET /pa165/rest/admin/getById?id={id}` <br />
-Http Code: 200 OK
+Http Code: 200 OK <br />
 Request: `GET /pa165/rest/admin/getByName?firstName={firstName}&lastName={lastName}` <br />
 Http Code: 200 OK
 
