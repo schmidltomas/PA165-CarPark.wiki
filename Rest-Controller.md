@@ -1,6 +1,6 @@
 ### Admin/Employee resources collection 
 
-"admin" can be exchanged for "employee"
+Note: To access employee resources `admin` can be exchanged for `employee`.
 
 Return admins collection <br />
 Request: `GET /pa165/rest/admin/getAll` <br />
@@ -12,16 +12,35 @@ Request: `GET /pa165/rest/admin/getById?id={id}` <br />
 
 Create new admin resource <br />
 Request: `POST /pa165/rest/admin/create/` <br />
-REQUEST BODY: AdminDTO (example: { "username": "tschmidl", "password": "admin", "email": "schmidltomas@gmail.com", "firstName": "Tomáš", "secondName": "Schmidl", "userRole": "ROLE_ADMIN"
+Rqeuest body:
+```
+{ 
+    "username": "tschmidl", 
+    "password": "admin", 
+    "email": "admin@company.com", 
+    "firstName": "Tomáš", 
+    "secondName": "Schmidl", 
+    "userRole": "ROLE_ADMIN"
 }
+```
 
 Delete admin resource <br />
 Request: `DELETE /pa165/rest/admin/remove/{id}` <br />
 
 Update admin resource <br />
 Request: `PUT /pa165/rest/admin/update/` <br />
-REQUEST BODY: AdminDTO (example: { "id" : "1" "username": "tschmidl", "password": "admin", "email": "schmidltomas@gmail.com", "firstName": "Tomáš", "secondName": "Schmidl", "userRole": "ROLE_ADMIN"
+Request body 
+```
+{
+    "id" : "1",
+    "username": "tschmidl", 
+    "password": "admin", 
+    "email": "admin@company.com", 
+    "firstName": "Tomáš", 
+    "secondName": "Schmidl", 
+    "userRole": "ROLE_ADMIN"
 }
+```
 
 ### Car resources collection 
 
@@ -37,14 +56,39 @@ Request: `GET /pa165/rest/car/getBySpz?spz={spz}` <br />
 
 Create new car resource <br />
 Request: `POST /pa165/rest/car/create/` <br />
-REQUEST BODY: CarDTO { "brand": "BMW", "seats": 5, "evidence_number": "2B38206", "fuel_type": "diesel", "fuel_consumption": 6.7, "home_location": "Brno", "current_location": "Brno"}
+Request body: 
+```
+{
+    "brand": "BMW",
+    "model": "330d",
+    "seats": 5,
+    "evidenceNumber": "2B38206", 
+    "fuelType": "diesel", 
+    "fuelConsumption": 6.7, 
+    "homeLocation": "Brno", 
+    "currentLocation": "Brno"
+}
+```
 
 Remove car resource <br />
 Request: `DELETE /pa165/rest/car/remove/{id}` <br />
 
 Uprate car resource <br />
 Request: `PUT /pa165/rest/car/update/` <br />
-REQUEST BODY: CarDTO { "id" : "1" "brand": "BMW", "seats": 5, "evidence_number": "2B38206", "fuel_type": "diesel", "fuel_consumption": 6.7, "home_location": "Brno", "current_location": "Brno"}
+Request body:
+```
+{
+    "id": "1",
+    "brand": "BMW",
+    "model": "330d",
+    "seats": 5,
+    "evidenceNumber": "2B38206", 
+    "fuelType": "diesel", 
+    "fuelConsumption": 6.7, 
+    "homeLocation": "Brno", 
+    "currentLocation": "Brno"
+}
+```
 
 
 ### Reservation resources collection
@@ -57,11 +101,31 @@ Request: `GET /pa165/rest/reservation/getById?id={id}` <br />
 
 Create new reservation resource <br />
 Request: `POST /pa165/rest/reservation/create/` <br />
-REQUEST BODY: ReservationDTO
+Request body:
+```
+{
+	"employee": { EmployeeDTO },
+	"car": { CarDTO },
+	"startDate": "2017-01-01",
+	"endDate": "2017-01-02",
+	"distance": 120,
+	"purpose": "Business meeting"
+}
+```
 
 Remove reservation resource <br />
 Request: `DELETE /pa165/rest/reservation/remove/{id}` <br />
 
 Uprate reservation resource <br />
 Request: `PUT /pa165/rest/reservation/update/` <br />
-REQUEST BODY: ReservationDTO
+```
+{
+	"id": 1,
+	"employee": { EmployeeDTO },
+	"car": { CarDTO },
+	"startDate": "2017-01-01",
+	"endDate": "2017-01-02",
+	"distance": 120,
+	"purpose": "Business meeting"
+}
+```
